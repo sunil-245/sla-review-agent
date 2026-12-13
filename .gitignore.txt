@@ -1,0 +1,5 @@
+*.xlsx
+!SLA_sample_data.xlsx
+__pycache__/
+.env
+.streamlit/secrets.toml
